@@ -31,3 +31,7 @@ The game takes place in a fictional world filled with challenges, hidden items, 
 - Obstacles and challenges
 
 - Score system
+
+[Home](https://github.com/Lore208/PixelQuest/wiki/Game-Concept)
+
+[Controls](https://github.com/Lore208/PixelQuest/wiki/Controls)
