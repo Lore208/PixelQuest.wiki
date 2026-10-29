@@ -7,3 +7,7 @@
 - Collect points.
 
 - Avoid obstacles.
+
+[Controls](https://github.com/Lore208/PixelQuest/wiki/Controls)
+
+[Game concept](https://github.com/Lore208/PixelQuest/wiki/Game-Concept)
