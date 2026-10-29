@@ -15,4 +15,8 @@
 - Space — Jump
 
 - Esc — Pause the game
+
+[Home](https://github.com/Lore208/PixelQuest/wiki)
+
 [Game concept:](https://github.com/Lore208/PixelQuest/wiki/Game-Concept)
+
